@@ -1,0 +1,22 @@
+# Build outputs (distributed via GitHub Releases)
+*.exe
+*.exe.config
+*.pdb
+*.zip
+/dist/
+/release/
+
+# Local runtime data
+tracker.json
+tracker.json.*.tmp
+startup-preference.txt
+startup-preference.txt.*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+.idea/
+*.user
